@@ -1,0 +1,14 @@
+# Core Libraries
+pandas
+numpy
+matplotlib
+scikit-learn
+streamlit
+# Deep Learning (LSTM)
+tensorflow
+# Visualization
+seaborn
+keras_tuner
+GRU
+
+
